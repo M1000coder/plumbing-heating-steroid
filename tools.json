@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Flow rate",
+    "kind": "rate",
+    "unit": "L/min"
+  },
+  {
+    "name": "Pipe velocity",
+    "kind": "ratio",
+    "unit": "m/s"
+  },
+  {
+    "name": "Water volume in pipe",
+    "kind": "volume",
+    "unit": "L"
+  },
+  {
+    "name": "Radiator power",
+    "kind": "power",
+    "unit": "W"
+  },
+  {
+    "name": "Boiler sizing",
+    "kind": "mul",
+    "unit": "kW"
+  },
+  {
+    "name": "Expansion vessel",
+    "kind": "percent",
+    "unit": "L"
+  },
+  {
+    "name": "Heat loss estimate",
+    "kind": "mul",
+    "unit": "W"
+  },
+  {
+    "name": "Pump head",
+    "kind": "ratio",
+    "unit": "m"
+  },
+  {
+    "name": "Pressure from force",
+    "kind": "pressure",
+    "unit": "kPa"
+  },
+  {
+    "name": "Tank refill time",
+    "kind": "ratio",
+    "unit": "h"
+  },
+  {
+    "name": "Pipe length quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Fittings count",
+    "kind": "material",
+    "unit": "fittings"
+  },
+  {
+    "name": "Insulation sleeves",
+    "kind": "material",
+    "unit": "sleeves"
+  },
+  {
+    "name": "Drain fall",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Gradient drop",
+    "kind": "mul",
+    "unit": "cm"
+  },
+  {
+    "name": "Hot water energy",
+    "kind": "mul",
+    "unit": "kWh"
+  },
+  {
+    "name": "Gas consumption",
+    "kind": "rate",
+    "unit": "m\u00b3/h"
+  },
+  {
+    "name": "Leak loss per day",
+    "kind": "mul",
+    "unit": "L"
+  },
+  {
+    "name": "Service quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Call-out margin",
+    "kind": "margin",
+    "unit": "\u20ac"
+  }
+]
